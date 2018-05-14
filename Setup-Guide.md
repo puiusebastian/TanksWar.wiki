@@ -1,6 +1,8 @@
 Setting up TanksWar is a 4 step process:
-1. 
-
+1. [Setup MySQL server](https://github.com/puiusebastian/TanksWar/wiki/Setup-Guide#step-1-setup-mysql-server)
+2. [Setup Apache Tomcat server](https://github.com/puiusebastian/TanksWar/wiki/Setup-Guide#step-2-setup-apache-tomcat-server)
+3. [Run Web Services Server](https://github.com/puiusebastian/TanksWar/wiki/Setup-Guide#step-3-run-web-services-server)
+4. [Run Web Server](https://github.com/puiusebastian/TanksWar/wiki/Setup-Guide#step-4-run-web-server)
 ## Step 1: Setup MySQL server
 Create a database names "tanks_war" on the server. To create the necessary tables and populate them, run the sql script which can be found at https://github.com/puiusebastian/TanksWar/blob/master/TanksWarWebServices/src/webservices/tanks_war.sql
 
